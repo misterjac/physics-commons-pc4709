@@ -1,0 +1,9 @@
+# Audit of the image, winding ambiguity and slab example
+
+**Atomic convention.** The data are differences at fixed orbital content relative to the identity block. At a fixed momentum the positive parity on the negative spectral space equals the negative inertia of the product of orbital inversion and the point-gap block. The eight half-lattice inversion centres give the eight Walsh characters. Enumerating all residue tuples and checking the determinant of their lattice, independently of the triangular proof, gives 4,096 possible representation labels.
+
+**Point-gap extension.** The affine determinant-sign condition leaves 256 labels. Numerical diagonalization of the doubled Hamiltonians verifies all eight corners for each of the seven independent generating models. The proof of a global point gap uses the full trigonometric symbols. No discretized minimum is needed to certify the gap. This exhibit proves that each candidate satisfying the sign test occurs.
+
+**Strong invariant.** Inversion traces are rank-subtracted before changing coordinates to finite differences. After imposing the affine condition, summing the eight signed multiplicities and dividing by two gives exactly half the triple residue modulo two. The sign of the strong generator was checked at the south-pole preimage and by integrating the invariant on two meshes. Its square has strong winding two with the same corner parities as the trivial block. The generator for a pair of axes is Hermitian and has constant determinant sign and no third-momentum dependence.
+
+**Boundary test.** The periodic ellipses avoid zero by 0.6. Diagonalizing the actual 22-cell open cut reproduces both open subchains, including the zero level. The two opposite scalar windings cancel in the full periodic determinant. The example establishes an ambiguity for that surface cut and direct-sum Hamiltonian. Whether it survives channel mixing is a separate question. [Executed calculations](check_output.txt)

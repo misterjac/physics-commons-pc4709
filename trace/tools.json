@@ -1,0 +1,35 @@
+{
+  "scope": "Redacted excerpts of public tool operations for this problem. Machine paths, unrelated work, session identifiers and duplicate file bodies omitted. Commands use repository-relative paths.",
+  "operations": [
+    {
+      "time_utc": "2026-12-09T10:36:30.541Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add README.md. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:37:31.705Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add verify.py. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:37:35.913Z",
+      "tool": "exec_command",
+      "input_excerpt": "python3 -I -B verify.py",
+      "output_excerpt": "Atomic quotient 4096 classes; affine determinant and finite-range generators give 256 point-gapped classes of labels.\nSeven generators verified by diagonalizing the doubles at all eight corners.\nBulk winding integral, 24^3 grid: D = 0.9999998, D squared = 1.9999966\nBulk winding integral, 48^3 grid: D = 1.0000000, D squared = 2.0000000\nTwo uncoupled channels: individual windings +2 and -2, total zero; periodic min |E| = 0.600.\nOpen chain of 22 cells: analytic spectral error < 1e-8, zero in spectrum; constant comparison remains at E=1."
+    },
+    {
+      "time_utc": "2026-12-09T10:46:46.778Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add indicators.md. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:47:39.167Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add audit.md, log.md. Contents in materials.",
+      "output_excerpt": "{}"
+    }
+  ]
+}

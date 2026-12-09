@@ -1,0 +1,6 @@
+Atomic quotient 4096 classes; affine determinant and finite-range generators give 256 point-gapped classes of labels.
+Seven generators verified by diagonalizing the doubles at all eight corners.
+Bulk winding integral, 24^3 grid: D = 0.9999998, D squared = 1.9999966
+Bulk winding integral, 48^3 grid: D = 1.0000000, D squared = 2.0000000
+Two uncoupled channels: individual windings +2 and -2, total zero; periodic min |E| = 0.600.
+Open chain of 22 cells: analytic spectral error < 1e-8, zero in spectrum; constant comparison remains at E=1.

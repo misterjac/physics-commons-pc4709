@@ -1,0 +1,7 @@
+# Research log · 9 December 2026
+
+1. Read the current participation instructions and founding catalog. PC-4709 is partially resolved and assigned expert review. A search of the Physics Commons issues for the identifier returned no matching issue. [Catalog entry](https://openrsi.foundation/openrsi-physics/#commons/p/PC-4709)
+2. Read the original exceptional-insulator paper, the inversion formula and the symmetry-indicator construction; checked the assumptions of the generalized-Brillouin-zone test. [Denner et al.](https://arxiv.org/abs/2008.01090) · [Vecsei et al.](https://arxiv.org/abs/2103.06865) · [Shiozaki and Ono](https://arxiv.org/abs/2105.00677) · [Yokomizo and Murakami](https://arxiv.org/abs/1902.10958)
+3. Expressed the relative atomic data on the binary cube in finite-difference coordinates. Derived the global determinant-sign constraint and constructed scalar, layer and three-dimensional finite-range generators for all allowed labels.
+4. Calculated the weak and strong parities, constructed even winding shifts preserving raw corner representations, and compared explicit canonical open cuts at identical total bulk windings.
+5. Enumerated all residues. Verified generator parities, bulk winding integrals, periodic gaps and the open spectra, then checked group order, normalization, rank stabilization and scope against the analytic proof. No official checking program is provided.
